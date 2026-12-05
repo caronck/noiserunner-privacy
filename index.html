@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《噪域行者》隐私政策</title>
+<style>
+body{margin:0;background:#f5f7f9;color:#1b2430;font:1rem/1.75 system-ui,sans-serif}
+main{max-width:44rem;margin:auto;padding:2rem 1.25rem 3rem}
+h1{font-size:1.85rem;line-height:1.3}
+h2{font-size:1.2rem;margin-top:1.8rem}
+a{color:#075f78}
+code{background:#e8edf1;padding:0 .25rem;border-radius:.2rem}
+table{width:100%;border-collapse:collapse;margin:.75rem 0;font-size:.86rem;line-height:1.5}
+th,td{border:1px solid #c9d3da;padding:.45rem .5rem;text-align:left;vertical-align:top}
+th{background:#e8edf1;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<h1>《噪域行者》隐私政策</h1>
+<p>开发者展示名称为「一颗橙子」。本政策说明《噪域行者》Android 试玩版（包名 <code>com.noiserunner.taptap</code>）如何处理游戏存档、登录与认证信息、联系邮件，以及你查阅、更正、删除这些信息的方式。</p>
+<h2>游戏存档与设置</h2>
+<p>游戏在设备本地保存关卡进度、通关成绩、角色选择、装备、晶片、角色强化和声音设置，以便下次启动时继续游戏。试玩版没有云存档或在线排行榜，游戏逻辑不会将这些本地记录上传给开发者。</p>
+<p>删除方式：游戏内「设置 → 清除本机存档」会立即清空本机进度与设置；也可以在 Android 系统的应用设置中清除《噪域行者》的应用数据。两种操作都会重置进度。</p>
+<h2>TapTap 登录与实名认证</h2>
+<p>本版本通过 TapSDK 提供 TapTap 登录、实名认证和防沉迷。游戏在你同意本政策后初始化 TapSDK，并使用 TapTap 账号标识发起认证。游戏只获取认证结果和是否允许游玩的状态，用于决定是否开放关卡。</p>
+<p>TapSDK 由易玩（上海）网络科技有限公司提供。按照其官方说明，为实现上述功能，SDK 可能处理账号标识、认证相关信息、网络状态、Wi-Fi 信息、设备型号和系统版本等信息。实名认证过程涉及的信息、处理方式以及权利行使途径详见 <a href="https://developer.taptap.cn/docs/sdk/start/agreement/">TapSDK 隐私政策</a>。</p>
+<h2>账号与注销</h2>
+<p>本游戏不建立独立的游戏账号，没有注册流程、登录密码或云端账号资料，因此不存在需要注销的游戏账号。实名认证使用 TapTap 账号标识完成，该标识只在本机用于获取认证结果，开发者不另存账号资料。</p>
+<p>你可以在 TapTap 客户端内解除对《噪域行者》的授权，或通过下方邮箱要求开发者协助处理。解除授权后，下次启动需要重新登录与实名认证。</p>
+<h2>权限与第三方服务</h2>
+<p>游戏在你同意本政策后启动团结引擎（Unity）。引擎在启动时可能通过 Android 系统接口读取 Android ID，用于获取引擎运行所需的设备标识。拒绝本政策会退出游戏，游戏引擎和登录服务不会启动。引擎提供方对相关信息的处理说明见 <a href="https://unity.cn/legal/china-privacy-policy">Unity 中国隐私政策</a>。</p>
+<p>本版本仅声明互联网访问和查看网络状态权限，用于连接 TapTap 登录与认证服务；未声明通讯录、短信、位置、相机、存储等权限。未接入广告或支付服务。通过 TapTap 浏览详情、下载或使用社区时，相关信息处理适用 TapTap 平台的隐私政策。</p>
+<h2>接入第三方 SDK 情况说明</h2>
+<p>本版本仅接入下表两个第三方组件。除下表列明的目的外，游戏不会向第三方提供你的信息。两个 SDK 都在你同意本政策后才初始化；点击「不同意并退出」时，游戏不会启动引擎与任何 SDK。</p>
+<table>
+<tr><th>SDK 名称</th><th>开发者（全称）</th><th>使用目的</th><th>使用场景</th><th>调用权限</th><th>个人信息类型与方式</th><th>隐私政策链接</th><th>频次与时机</th></tr>
+<tr>
+<td>团结引擎（Unity 3D）</td>
+<td>优三缔科技（上海）有限公司</td>
+<td>提供游戏运行与渲染环境</td>
+<td>进入游戏后运行</td>
+<td>无系统权限申请</td>
+<td>通过系统接口读取 Android ID，用于引擎运行所需的设备标识</td>
+<td><a href="https://unity.cn/legal/china-privacy-policy">unity.cn/legal/china-privacy-policy</a></td>
+<td>每次启动进入游戏时读取一次</td>
+</tr>
+<tr>
+<td>TapSDK（登录 / 合规认证）</td>
+<td>易玩（上海）网络科技有限公司</td>
+<td>TapTap 登录、实名认证、防沉迷</td>
+<td>首次启动及每次启动后的认证环节</td>
+<td>网络访问、查看网络状态</td>
+<td>TapTap 账号标识（openId）、实名与认证状态、网络状态、Wi-Fi 信息、设备型号与系统版本</td>
+<td><a href="https://developer.taptap.cn/docs/sdk/start/agreement/">developer.taptap.cn/docs/sdk/start/agreement</a></td>
+<td>你点击「同意并继续」并发起认证时调用</td>
+</tr>
+</table>
+<h2>未成年人保护与适龄提示</h2>
+<p>本作含像素战斗与闪烁特效，适龄提示为 16+，与商店页分级保持一致，建议未成年人在监护人指导下游玩。未满 18 周岁的玩家按国家有关规定接受实名认证、时段与时长限制。</p>
+<p>未满十四周岁的玩家如需通过邮件提交个人信息，请先由监护人了解本政策并取得其同意。监护人可通过下方邮箱联系开发者，提出查阅、更正或删除请求。</p>
+<h2>内容与素材说明</h2>
+<p>本作部分像素美术素材使用 AI 图像生成工具辅助制作，由开发者筛选、修整并整合进游戏；游戏内不含 AI 生成的可交互文本、实时生成内容或个性化推荐。如后续在更大范围使用 AI 生成内容，开发者会在版本更新前修改本页并同步声明。</p>
+<h2>联系开发者</h2>
+<p>你主动发邮件时，开发者会收到你的邮件地址及你发送的内容，用于处理和回复问题。邮件按处理问题所需的期限保留，依法需要继续保存的情形除外。你可以通过下方邮箱询问、查阅、更正或请求删除与联系邮件有关的个人信息。请避免在邮件中附带与问题无关的敏感信息。</p>
+<p>隐私联系邮箱 <a href="mailto:870864087@qq.com">870864087@qq.com</a></p>
+<h2>政策更新</h2>
+<p>本政策更新时会直接修改本页内容，游戏下一次启动会显示更新后的政策并重新征求同意。后续如接入广告或支付服务，开发者会在启用前更新本页，说明服务提供方、涉及的信息、使用目的、处理方式及相关隐私政策链接，并在游戏内告知相关变化。</p>
+</main>
+</body>
+</html>
